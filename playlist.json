@@ -1,0 +1,53 @@
+{
+    "Estilo":{
+        "Pagode" : {
+            "Artistas" : {
+                "Léo Foguete" : {
+                    "musica" : "https://youtu.be/oB8D1TCPoo4?si=ZJU_vh3KF8MC3HIX",
+                    "sobre" : "harry_styles.txt"
+                },
+              "Ferrugem" : {
+                    "musica" : "https://youtu.be/JhXagtxvDKY?si=qziD-XwcXpn9eurY",
+                    "sobre" : "ferrugem.txt"
+                }
+            }
+        },
+        "Rock" : {
+            "Artistas" : {
+                "Bon Jovi" : {
+                    "musica" : "https://www.youtube.com/watch?v=9BMwcO6_hyA&list=RD9BMwcO6_hyA&start_radio=1",
+                    "sobre" : "bon_jovi.txt"
+                },
+                "Beatles" : {
+                    "musica" : "https://www.youtube.com/watch?v=2Q_ZzBGPdqE&list=RD2Q_ZzBGPdqE&start_radio=1&pp=ygUHYmVhdGxlc6AHAQ%3D%3D",
+                    "sobre" : "beatles.txt"
+                }
+            }
+        },
+        "Setanejo" : {
+            "Artistas" : {
+                "Marília Mendonça" : {
+                    "musica" : "https://youtu.be/eCyMh-mZ1B0?si=fuC2SlHwb9LxRr-6",
+                    "sobre" : "marilia_mendonca.txt"
+                },
+                "Ana Castela" : {
+                    "musica" : "https://youtu.be/f58W_FVXBLg?si=Wo2oKCINmTV5-ZMf",
+                    "sobre" : "ana_castela.txt"
+                }
+            }
+        },
+        "Pop" : {
+            "Artistas" : {
+                "Harry Styles" : {
+                    "musica" : "https://youtu.be/qN4ooNx77u0?si=Wk6ZKLsHEdqhA1cy",
+                    "sobre" : "harry_styles.txt"
+                },
+                "Michael Jackson" : {
+                    "musica" : "https://youtu.be/h_D3VFfhvs4?si=znyepfUo12olwxwU",
+                    "sobre" : "michael_jackson.txt"
+            }
+        }
+    }
+}
+}
+
